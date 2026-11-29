@@ -8,6 +8,8 @@ buildscript {
     repositories {
         mavenCentral()
         google()
+        maven { url 'https://jitpack.io' }
+        maven { url 'https://maven.brott.dev' }
     }
     dependencies {
         // Note for FTC Teams: Do not modify this yourself.
@@ -21,9 +23,13 @@ allprojects {
     repositories {
         mavenCentral()
         google()
+        maven { url 'https://jitpack.io' }
+        maven { url 'https://maven.brott.dev' }
     }
 }
 
 repositories {
     mavenCentral()
+    maven { url 'https://jitpack.io' }
+    maven { url 'https://maven.brott.dev' }
 }
